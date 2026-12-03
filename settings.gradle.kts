@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Android-starter"
+rootProject.name = "GiG"
 include(":app")
 include(":updatekit")

@@ -1,4 +1,4 @@
-package com.mcallzbl.android_starter
+package com.donlucaa.gig
 
 import org.junit.Test
 

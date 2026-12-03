@@ -1,4 +1,4 @@
-package com.mcallzbl.android_starter.ui.theme
+package com.donlucaa.gig.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

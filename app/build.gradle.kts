@@ -9,11 +9,11 @@ plugins {
 }
 
 android {
-    namespace = "com.mcallzbl.android_starter"
+    namespace = "com.donlucaa.gig"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.mcallzbl.android_starter"
+        applicationId = "com.donlucaa.gig"
         minSdk = 26
         targetSdk = 37
         versionCode = 1

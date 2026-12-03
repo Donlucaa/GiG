@@ -1,4 +1,4 @@
-package com.mcallzbl.android_starter.di
+package com.donlucaa.gig.di
 
 import dagger.Module
 import dagger.Provides
